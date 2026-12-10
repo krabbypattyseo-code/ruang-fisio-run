@@ -346,8 +346,8 @@ export const runnerProfile = {
   /** Ganti dengan foto profil asli di /public/profile.webp */
   photoSrc: "/profile.webp",
   socials: {
-    instagram: "https://instagram.com/",
-    tiktok: "https://www.tiktok.com/",
+    instagram: "https://www.instagram.com/harist_nazili/",
+    tiktok: "https://www.tiktok.com/@domba_mavis",
   },
   weightKg: 68,
   /**

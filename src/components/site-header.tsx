@@ -43,6 +43,7 @@ const navTree: NavNode[] = [
   },
   { href: "/gear", label: "Gear" },
   { href: "/programs", label: "Programs" },
+  { href: "/profil", label: "Profil" },
 ];
 
 function pathMatches(pathname: string, href: string) {

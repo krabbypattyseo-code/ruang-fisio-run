@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/event/gtr-ultra-30k/rencana",
     "/event/gtr-ultra-30k/strategi",
     "/gear",
+    "/profil",
     ...gearItems.map((item) => `/gear/${item.id}`),
     ...programRoutes,
     ...sessions.map((session) => `/sesi/${session.id}`),
